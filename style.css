@@ -1,0 +1,87 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.aq{
+    background-color: dimgray;
+}
+h2{
+    color: darkmagenta;
+    text-align: center;
+    margin-bottom: 30px;
+}
+.box{
+    width: 800px;
+    height: 200px;
+    border: 7px solid darkmagenta;
+    display: flex;
+    border-radius: 15px;
+    margin: auto;
+    margin-bottom: 70px;
+    justify-content: center;
+}
+.box2{
+width: 96px;
+height: 130px;
+align-items: center;
+background-color: white;
+border-radius: 10px;
+margin-left: 20px;
+margin:20px ;
+}
+.box1{
+    width: 800px;
+    height: 200px;
+    border: 7px solid darkmagenta;
+    display: flex;
+    border-radius: 15px;
+    margin: auto;
+    margin-bottom: 70px;
+    justify-content: start;
+}
+.box10{
+    width: 800px;
+    height: 200px;
+    border: 7px solid darkmagenta;
+    display: flex;
+    border-radius: 15px;
+    margin: auto;
+    margin-bottom: 70px;
+    justify-content: end;
+}
+.box11{
+    width: 800px;
+    height: 200px;
+    border: 7px solid darkmagenta;
+    display: flex;
+    border-radius: 15px;
+    margin: auto;
+    margin-bottom: 70px;
+    justify-content: center;
+   gap: 200px;
+}
+.box12{
+    width: 800px;
+    height: 200px;
+    border: 7px solid darkmagenta;
+    display: flex;
+    border-radius: 15px;
+    margin: auto;
+    margin-bottom: 70px;
+    justify-content: center;
+   gap: 150px;
+}
+.box15{
+    width: 800px;
+    height: 200px;
+    border: 7px solid darkmagenta;
+    display: flex;
+    border-radius: 15px;
+    margin: auto;
+    margin-bottom: 70px;
+    justify-content: center;
+   gap: 100px;
+}
+
+
